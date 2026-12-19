@@ -20,3 +20,11 @@ Home-cooked Southern, Cajun, and Caribbean-inspired dishes. Bold flavor, moderat
 - [Seafood Gumbo](cajun/seafood-gumbo.md)
 
 Notes: Recipes are based on our cooking sessions and preferred approaches, not claims of a single authentic regional standard. Use reduced-sodium stocks and no-salt-added canned beans where practical.
+
+## Next meal — Noir Nashville photo-inspired (planned, not restaurant recipes)
+- [Cajun Garlic-Butter Lamb Chops](southern/cajun-garlic-butter-lamb-chops.md)
+- [Cajun Smothered Cabbage](southern/cajun-smothered-cabbage.md)
+- [Baked Smoked Gouda Mac and Cheese](southern/smoked-gouda-mac-and-cheese.md)
+
+## Next dessert (planned)
+- [Vanilla Layer Cake with Chocolate Frosting](desserts/vanilla-cake-chocolate-frosting.md)
